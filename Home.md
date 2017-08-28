@@ -13,4 +13,12 @@ Missing data can occur based on the following mechanisms:
 * Missing Completely at Random (MCAR)
 * Missing not at Random (MNAR)
 
+3. Patterns of missing data:
+There are about 3 missing data patterns:
+a) Univariate
+b) Monotone
+c) Arbitrary
+
+
+
 
