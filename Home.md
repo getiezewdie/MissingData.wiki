@@ -1,0 +1,3 @@
+Missing Data Notes:
+* Missing data can occur at the unit level or at the item level. A unit level nonresponse occurs when no information is collected from a respondent. For example, subjects may refuse to take a survey or do not show up for the survey. An item nonresponse refers to the incomplete information collected from a respondent. For example, subjects may fill out the survey and missed a couple of questions and answered the rest of the questions. Hence, the missing data problem at the item level can be addressed in three perspectives:
+1. 
