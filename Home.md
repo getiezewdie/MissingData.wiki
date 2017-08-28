@@ -11,4 +11,6 @@ The statistical inference that will be made will depend on the proportion of the
 Missing data can occur based on the following mechanisms:
 * Missing at Random (MAR)
 * Missing Completely at Random (MCAR)
+* Missing not at Random (MNAR)
+
 
